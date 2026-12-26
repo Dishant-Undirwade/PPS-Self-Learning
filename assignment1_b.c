@@ -5,7 +5,7 @@ int main() {
 
     printf("Checking student result...\n");
 
-    if (marks == 40) {
+    if (marks >= 40) {
         printf("Student has passed!\n");
     } else {
         printf("Student has failed.\n");
